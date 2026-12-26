@@ -2,7 +2,7 @@
 A tiny weather station built with an ESP32 and a 1.3" OLED. It shows the live temperature, a weather icon, a clock with seconds, and lets you switch cities with a touch sensor.
 The OLED driver, the font and the icons are written from scratch. No display library is needed.
 
-🎥 Video tutorial: https://youtu.be/XKwrIz_XILM?si=xZGKE-chsmyKI70j
+🖥️📽️ YouTube Tutorial Video Link: https://youtu.be/XKwrIz_XILM?si=xZGKE-chsmyKI70j
 
 Features
 
